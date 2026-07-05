@@ -1,0 +1,6 @@
+{
+  "name": "Replio",
+  "description": "Replio is an autonomous AI Sales Employee Platform that manages lead pipelines, qualifies leads, trains on company knowledge, and automates sales follow-ups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
